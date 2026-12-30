@@ -12,7 +12,7 @@
 <img src="preview.png" alt="Orbital Drift Omarchy Theme Preview" width="96%"/>
 
 **Cozy retro pixel-art deep-space theme for Omarchy &amp; Hyprland (`Night Voyage` palette).**  
-*Midnight blue surfaces · warm starlight gold &amp; cool cyan accents · 13 curated `≥ 1920×1080` space wallpapers.*
+*Midnight blue surfaces · warm starlight gold &amp; cool cyan accents · 3 verified public-domain NASA/JWST/Hubble/Cassini `1920×1080` space wallpapers.*
 
 </div>
 
@@ -70,4 +70,4 @@ Matches `colors.toml` directly (`foreground` on `background`: **14.84:1**, `acce
 ## 📜 Credits &amp; License
 
 - Original **Orbital Drift** palette, shell surface styling &amp; preview screenshot: **MIT License** — see [`LICENSE`](LICENSE).
-- Curated wallpapers inside `backgrounds/`: see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- Public-domain NASA/JWST/Hubble/Cassini wallpapers in `backgrounds/` with exact source URLs &amp; credits: see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
